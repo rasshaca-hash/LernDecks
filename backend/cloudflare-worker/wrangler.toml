@@ -1,0 +1,8 @@
+name = "schreibstudio-ai"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Ganti dengan domain situsmu (pisahkan dengan koma). Ini bukan secret.
+ALLOWED_ORIGIN = "https://USERNAME.github.io"
+OPENAI_MODEL = "gpt-4o-mini"

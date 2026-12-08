@@ -1,0 +1,824 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="generator" content="Astro v5.18.2"><!-- <link rel="preload" as="image" href={src} alt="Hero" /> --><title>Typography Example Post | Rasya</title><link rel="canonical" href="https://astroship.web3templates.com/blog/kitchensink/"><meta name="description" content="Rasya - Welcome to my personal website and portfolio."><meta name="robots" content="index, follow"><meta property="og:title" content="Rasya - Personal Website"><meta property="og:type" content="website"><meta property="og:image" content="https://astroship.web3templates.com/opengraph.jpg"><meta property="og:url" content="https://astroship.web3templates.com/blog/kitchensink/"><meta property="og:image:url" content="https://astroship.web3templates.com/opengraph.jpg"><meta property="og:image:alt" content="Rasya Homepage Screenshot"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@rasya"><meta name="twitter:creator" content="@rasya"><link rel="stylesheet" href="/assets/a1.DQS7AqAX.css"></head> <body> <div id="dt-floating-dock-root" class="dt-dock-wrapper" aria-label="Navigasi Bawah Melayang">
+  <!-- Popover Menu Fitur -->
+  <div id="dt-dock-fitur-popover" class="dt-dock-popover dt-dock-popover-left" role="menu" aria-hidden="true">
+    <div class="dt-dock-popover-head">
+      <span>Fitur &amp; Belajar</span>
+      <i aria-hidden="true"></i>
+    </div>
+    <a href="/" class="dt-dock-pop-item" role="menuitem">
+      <span class="dt-dock-pop-title">Beranda</span>
+      <span class="dt-dock-pop-desc">Halaman utama &amp; ringkasan belajar</span>
+    </a>
+    <a href="/#edge-slider-a1" class="dt-dock-pop-item" role="menuitem">
+      <span class="dt-dock-pop-title">Topik &amp; Level</span>
+      <span class="dt-dock-pop-desc">Pilih topik &amp; level A1–B1</span>
+    </a>
+    <a href="/games" class="dt-dock-pop-item" role="menuitem">
+      <span class="dt-dock-pop-title">Games</span>
+      <span class="dt-dock-pop-desc">Mini-game tebak kata &amp; perubahan kata kerja</span>
+    </a>
+    <a href="/schreibstudio" class="dt-dock-pop-item" role="menuitem">
+      <span class="dt-dock-pop-title">Schreibstudio</span>
+      <span class="dt-dock-pop-desc">Studio latihan menulis bahasa Jerman</span>
+    </a>
+  </div>
+
+  <!-- Popover Garis Tiga (Tentang + Semua Coming Soon) -->
+  <div id="dt-dock-more-popover" class="dt-dock-popover dt-dock-popover-right" role="menu" aria-hidden="true">
+    <div class="dt-dock-popover-head">
+      <span>Menu Lainnya</span>
+      <i aria-hidden="true"></i>
+    </div>
+
+    <div class="dt-dock-soon-item" aria-disabled="true">
+      <div class="dt-dock-soon-text">
+        <span class="dt-dock-pop-title">Tentang</span>
+        <span class="dt-dock-pop-desc">Profil &amp; misi Deutsche Termin</span>
+      </div>
+      <span class="dt-dock-badge-soon">Coming Soon</span>
+    </div>
+
+    <div class="dt-dock-soon-item" aria-disabled="true">
+      <div class="dt-dock-soon-text">
+        <span class="dt-dock-pop-title">Blog</span>
+        <span class="dt-dock-pop-desc">Artikel tips belajar bahasa Jerman</span>
+      </div>
+      <span class="dt-dock-badge-soon">Coming Soon</span>
+    </div>
+
+    <div class="dt-dock-soon-item" aria-disabled="true">
+      <div class="dt-dock-soon-text">
+        <span class="dt-dock-pop-title">Kontak</span>
+        <span class="dt-dock-pop-desc">Hubungi tim pengembang</span>
+      </div>
+      <span class="dt-dock-badge-soon">Coming Soon</span>
+    </div>
+
+    <div class="dt-dock-soon-item" aria-disabled="true">
+      <div class="dt-dock-soon-text">
+        <span class="dt-dock-pop-title">Versi Pro</span>
+        <span class="dt-dock-pop-desc">Fitur latihan &amp; modul lengkap</span>
+      </div>
+      <span class="dt-dock-badge-soon">Coming Soon</span>
+    </div>
+  </div>
+
+  <!-- Kapsul Utama Floating Bottom Bar (Compact & Proporsional) -->
+  <nav class="dt-dock-bar" aria-label="Navigasi Utama">
+    <div class="dt-dock-tricolor" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+
+    <div class="dt-dock-gloss-sheen" aria-hidden="true"></div>
+
+    <!-- Kiri: Menu Inti -->
+    <div class="dt-dock-nav-group">
+      <a href="/" class="dt-dock-item" data-dock-route="/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5"></path>
+          <path d="M5 9.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"></path>
+        </svg>
+        <span>Home</span>
+      </a>
+
+      <button type="button" id="dt-dock-fitur-btn" class="dt-dock-item" data-dock-route="/fitur" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+        </svg>
+        <span>Fitur</span>
+      </button>
+
+      <a href="/pricing" class="dt-dock-item" data-dock-route="/pricing">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+        <span>Kosakata</span>
+      </a>
+    </div>
+
+    <span class="dt-dock-divider" aria-hidden="true"></span>
+
+    <!-- Kanan: Garis Tiga + Login -->
+    <div class="dt-dock-right-group">
+      <button type="button" id="dt-dock-more-btn" class="dt-dock-hamburger-btn" aria-label="Menu Lainnya &amp; Coming Soon" aria-expanded="false" title="Tentang &amp; Coming Soon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+
+      <a href="#" data-auth="true" class="dt-dock-login-btn">
+        <span>Login</span>
+      </a>
+    </div>
+  </nav>
+</div>
+
+<style id="dt-floating-dock-styles">
+  body {
+    padding-bottom: 6.5rem !important;
+  }
+
+  .dt-dock-wrapper {
+    position: fixed;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    z-index: 99999;
+    width: fit-content;
+    max-width: 94vw;
+    animation: dtDockEntrance 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes dtDockEntrance {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, 22px) scale(0.97);
+    }
+    100% {
+      opacity: 1;
+      transform: translate(-50%, 0) scale(1);
+    }
+  }
+
+  @keyframes dtDockPulseFloat {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-2px);
+    }
+  }
+
+  @keyframes dtGlossSweep {
+    0% {
+      transform: translateX(-140%) skewX(-22deg);
+    }
+    55%, 100% {
+      transform: translateX(300%) skewX(-22deg);
+    }
+  }
+
+  .dt-dock-bar {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px 8px 12px;
+    border-radius: 999px;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.99) 0%,
+      rgba(255, 255, 255, 0.96) 55%,
+      rgba(252, 250, 247, 0.98) 100%
+    );
+    border: 1px solid rgba(228, 228, 231, 0.95);
+    box-shadow:
+      0 16px 38px -10px rgba(24, 24, 27, 0.22),
+      0 6px 16px -4px rgba(153, 27, 27, 0.12),
+      inset 0 1.5px 1px rgba(255, 255, 255, 1),
+      inset 0 -1px 2px rgba(24, 24, 27, 0.05);
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    animation: dtDockPulseFloat 5.5s ease-in-out infinite;
+  }
+
+  .dt-dock-tricolor {
+    position: absolute;
+    top: 0;
+    left: 24px;
+    right: 24px;
+    height: 3px;
+    border-radius: 0 0 999px 999px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    z-index: 4;
+  }
+
+  .dt-dock-tricolor span:nth-child(1) { background: #18181b; }
+  .dt-dock-tricolor span:nth-child(2) { background: #dc2626; }
+  .dt-dock-tricolor span:nth-child(3) { background: #eab308; }
+
+  .dt-dock-gloss-sheen {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    width: 45%;
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.72) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    animation: dtGlossSweep 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  }
+
+  .dt-dock-nav-group {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .dt-dock-divider {
+    position: relative;
+    z-index: 3;
+    width: 1px;
+    height: 24px;
+    background: rgba(212, 212, 216, 0.85);
+    flex-shrink: 0;
+  }
+
+  .dt-dock-item {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: none;
+    background: transparent;
+    color: #52525b;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease, background-color 0.2s ease;
+  }
+
+  .dt-dock-item svg {
+    width: 18px;
+    height: 18px;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .dt-dock-item span {
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+
+  .dt-dock-item:hover {
+    color: #18181b;
+    background: rgba(254, 249, 195, 0.7);
+    transform: translateY(-2px);
+  }
+
+  .dt-dock-item:hover svg {
+    transform: scale(1.08);
+  }
+
+  .dt-dock-item.is-active {
+    color: #18181b;
+    background: linear-gradient(180deg, rgba(254, 240, 138, 0.72), rgba(254, 202, 202, 0.5));
+    box-shadow: inset 0 0 0 1px rgba(220, 38, 38, 0.25);
+  }
+
+  .dt-dock-right-group {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .dt-dock-hamburger-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    border: 1px solid rgba(228, 228, 231, 0.95);
+    background: rgba(250, 250, 249, 0.96);
+    color: #27272a;
+    cursor: pointer;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .dt-dock-hamburger-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .dt-dock-hamburger-btn:hover,
+  .dt-dock-hamburger-btn[aria-expanded="true"] {
+    background: rgba(254, 249, 195, 0.85);
+    border-color: rgba(234, 179, 8, 0.65);
+    color: #18181b;
+    transform: translateY(-1.5px);
+  }
+
+  .dt-dock-login-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 18px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #7f1d1d;
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.98) 0%,
+      rgba(254, 242, 242, 0.96) 55%,
+      rgba(254, 249, 195, 0.94) 100%
+    );
+    border: 1.5px solid #b91c1c;
+    box-shadow:
+      0 6px 16px -6px rgba(185, 28, 28, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 1);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+  }
+
+  .dt-dock-login-btn:hover {
+    transform: translateY(-2px);
+    border-color: #991b1b;
+    color: #18181b;
+    box-shadow:
+      0 10px 22px -6px rgba(185, 28, 28, 0.42),
+      0 0 0 2px rgba(234, 179, 8, 0.3);
+  }
+
+  .dt-dock-popover {
+    position: absolute;
+    bottom: calc(100% + 12px);
+    z-index: 10;
+    display: none;
+    width: min(300px, 88vw);
+    border-radius: 22px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.99);
+    border: 1px solid rgba(228, 228, 231, 0.98);
+    box-shadow:
+      0 24px 48px -12px rgba(24, 24, 27, 0.26),
+      0 8px 20px -6px rgba(24, 24, 27, 0.1);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    animation: dtPopoverRise 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .dt-dock-popover-left {
+    left: 0;
+  }
+
+  .dt-dock-popover-right {
+    right: 0;
+  }
+
+  .dt-dock-popover.is-open {
+    display: block;
+  }
+
+  @keyframes dtPopoverRise {
+    0% {
+      opacity: 0;
+      transform: translateY(10px) scale(0.97);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .dt-dock-popover-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 10px 8px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid #f4f4f5;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #71717a;
+  }
+
+  .dt-dock-popover-head i {
+    display: block;
+    width: 30px;
+    height: 3px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #18181b, #dc2626, #eab308);
+  }
+
+  .dt-dock-pop-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5px;
+    padding: 9px 12px;
+    border-radius: 14px;
+    text-decoration: none;
+    transition: background-color 0.18s ease, transform 0.18s ease;
+  }
+
+  .dt-dock-pop-item:hover {
+    background: rgba(254, 249, 195, 0.85);
+    transform: translateX(2px);
+  }
+
+  .dt-dock-pop-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #18181b;
+  }
+
+  .dt-dock-pop-desc {
+    font-size: 11px;
+    color: #71717a;
+  }
+
+  .dt-dock-soon-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 14px;
+    user-select: none;
+    cursor: not-allowed;
+    transition: background-color 0.18s ease;
+  }
+
+  .dt-dock-soon-item:hover {
+    background: #fafafa;
+  }
+
+  .dt-dock-soon-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .dt-dock-soon-text .dt-dock-pop-title {
+    color: #3f3f46;
+  }
+
+  .dt-dock-badge-soon {
+    flex-shrink: 0;
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #92400e;
+    background: #fef3c7;
+    border: 1px solid #fcd34d;
+    border-radius: 999px;
+    padding: 3px 8px;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 440px) {
+    .dt-dock-bar {
+      gap: 6px;
+      padding: 7px 8px 7px 10px;
+    }
+    .dt-dock-item {
+      padding: 6px 8px;
+    }
+    .dt-dock-login-btn {
+      padding: 8px 14px;
+    }
+  }
+</style>
+
+<script id="dt-floating-dock-script">
+  (function () {
+    const root = document.getElementById("dt-floating-dock-root");
+    if (!root) return;
+
+    const fiturBtn = document.getElementById("dt-dock-fitur-btn");
+    const fiturPop = document.getElementById("dt-dock-fitur-popover");
+    const moreBtn = document.getElementById("dt-dock-more-btn");
+    const morePop = document.getElementById("dt-dock-more-popover");
+
+    function closePops() {
+      if (fiturPop) fiturPop.classList.remove("is-open");
+      if (morePop) morePop.classList.remove("is-open");
+      if (fiturBtn) fiturBtn.setAttribute("aria-expanded", "false");
+      if (moreBtn) moreBtn.setAttribute("aria-expanded", "false");
+    }
+
+    if (fiturBtn && fiturPop) {
+      fiturBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        const willOpen = !fiturPop.classList.contains("is-open");
+        closePops();
+        if (willOpen) {
+          fiturPop.classList.add("is-open");
+          fiturBtn.setAttribute("aria-expanded", "true");
+        }
+      });
+    }
+
+    if (moreBtn && morePop) {
+      moreBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        const willOpen = !morePop.classList.contains("is-open");
+        closePops();
+        if (willOpen) {
+          morePop.classList.add("is-open");
+          moreBtn.setAttribute("aria-expanded", "true");
+        }
+      });
+    }
+
+    document.addEventListener("click", function (e) {
+      if (!root.contains(e.target)) {
+        closePops();
+      }
+    });
+
+    const p = window.location.pathname || "/";
+    const items = root.querySelectorAll("[data-dock-route]");
+    items.forEach(function (el) {
+      const r = el.getAttribute("data-dock-route");
+      if (r === "/" && p === "/") {
+        el.classList.add("is-active");
+      } else if (r !== "/" && r !== "/fitur" && p.startsWith(r)) {
+        el.classList.add("is-active");
+      }
+    });
+  })();
+</script></div>   <div class="max-w-(--breakpoint-xl) mx-auto px-4 sm:px-5">  <div class="mx-auto max-w-3xl mt-14"> <span class="text-blue-400 uppercase tracking-wider text-sm font-medium"> Technology </span> <h1 class="text-4xl lg:text-5xl font-bold lg:tracking-tight mt-1 lg:leading-tight"> Typography Example Post </h1> <div class="flex gap-2 mt-3 items-center flex-wrap md:flex-nowrap"> <span class="text-gray-400"> Charles North </span> <span class="text-gray-400">•</span> <time class="text-gray-400" datetime="2022-11-05T07:36:00.000Z"> Sat Nov 05 2022 </time> <span class="text-gray-400 hidden md:block">•</span> <div class="w-full md:w-auto flex flex-wrap gap-3"> <span class="text-sm text-gray-500">#mdx</span><span class="text-sm text-gray-500">#astro</span><span class="text-sm text-gray-500">#blog</span> </div> </div> </div> <div class="mx-auto prose prose-lg mt-6 max-w-3xl"> <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<h2 id="headings"><a name="Headings"></a>Headings</h2>
+<p>Sint sit cillum pariatur eiusmod nulla pariatur ipsum. Sit laborum anim qui mollit tempor pariatur nisi minim dolor. Aliquip et adipisicing sit sit fugiat commodo id sunt. Nostrud enim ad commodo incididunt cupidatat in ullamco ullamco Lorem cupidatat velit enim et Lorem. Ut laborum cillum laboris fugiat culpa sint irure do reprehenderit culpa occaecat. Exercitation esse mollit tempor magna aliqua in occaecat aliquip veniam reprehenderit nisi dolor in laboris dolore velit.</p>
+<h2 id="heading-two">Heading two</h2>
+<p>Aute officia nulla deserunt do deserunt cillum velit magna. Officia veniam culpa anim minim dolore labore pariatur voluptate id ad est duis quis velit dolor pariatur enim. Incididunt enim excepteur do veniam consequat culpa do voluptate dolor fugiat ad adipisicing sit. Labore officia est adipisicing dolore proident eiusmod exercitation deserunt ullamco anim do occaecat velit. Elit dolor consectetur proident sunt aliquip est do tempor quis aliqua culpa aute. Duis in tempor exercitation pariatur et adipisicing mollit irure tempor ut enim esse commodo laboris proident. Do excepteur laborum anim esse aliquip eu sit id Lorem incididunt elit irure ea nulla dolor et. Nulla amet fugiat qui minim deserunt enim eu cupidatat aute officia do velit ea reprehenderit.</p>
+<h3 id="heading-three">Heading three</h3>
+<p>Voluptate cupidatat cillum elit quis ipsum eu voluptate fugiat consectetur enim. Quis ut voluptate culpa ex anim aute consectetur dolore proident voluptate exercitation eiusmod. Esse in do anim magna minim culpa sint. Adipisicing ipsum consectetur proident ullamco magna sit amet aliqua aute fugiat laborum exercitation duis et.</p>
+<h4 id="heading-four">Heading four</h4>
+<p>Commodo fugiat aliqua minim quis pariatur mollit id tempor. Non occaecat minim esse enim aliqua adipisicing nostrud duis consequat eu adipisicing qui. Minim aliquip sit excepteur ipsum consequat laborum pariatur excepteur. Veniam fugiat et amet ad elit anim laborum duis mollit occaecat et et ipsum et reprehenderit. Occaecat aliquip dolore adipisicing sint labore occaecat officia fugiat. Quis adipisicing exercitation exercitation eu amet est laboris sunt nostrud ipsum reprehenderit ullamco. Enim sint ut consectetur id anim aute voluptate exercitation mollit dolore magna magna est Lorem. Ut adipisicing adipisicing aliqua ullamco voluptate labore nisi tempor esse magna incididunt.</p>
+<h5 id="heading-five">Heading five</h5>
+<p>Veniam enim esse amet veniam deserunt laboris amet enim consequat. Minim nostrud deserunt cillum consectetur commodo eu enim nostrud ullamco occaecat excepteur. Aliquip et ut est commodo enim dolor amet sint excepteur. Amet ad laboris laborum deserunt sint sunt aliqua commodo ex duis deserunt enim est ex labore ut. Duis incididunt velit adipisicing non incididunt adipisicing adipisicing. Ad irure duis nisi tempor eu dolor fugiat magna et consequat tempor eu ex dolore. Mollit esse nisi qui culpa ut nisi ex proident culpa cupidatat cillum culpa occaecat anim. Ut officia sit ea nisi ea excepteur nostrud ipsum et nulla.</p>
+<h6 id="heading-six">Heading six</h6>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<p><a href="#top">[Top]</a></p>
+<h2 id="paragraphs"><a name="Paragraphs"></a>Paragraphs</h2>
+<p>Incididunt ex adipisicing ea ullamco consectetur in voluptate proident fugiat tempor deserunt reprehenderit ullamco id dolore laborum. Do laboris laboris minim incididunt qui consectetur exercitation adipisicing dolore et magna consequat magna anim sunt. Officia fugiat Lorem sunt pariatur incididunt Lorem reprehenderit proident irure. Dolore ipsum aliqua mollit ad officia fugiat sit eu aliquip cupidatat ipsum duis laborum laborum fugiat esse. Voluptate anim ex dolore deserunt ea ex eiusmod irure. Occaecat excepteur aliqua exercitation aliquip dolor esse eu eu.</p>
+<p>Officia dolore laborum aute incididunt commodo nisi velit est est elit et dolore elit exercitation. Enim aliquip magna id ipsum aliquip consectetur ad nulla quis. Incididunt pariatur dolor consectetur cillum enim velit cupidatat laborum quis ex.</p>
+<p>Officia irure in non voluptate adipisicing sit amet tempor duis dolore deserunt enim ut. Reprehenderit incididunt in ad anim et deserunt deserunt Lorem laborum quis. Enim aute anim labore proident laboris voluptate elit excepteur in. Ex labore nulla velit officia ullamco Lorem Lorem id do. Dolore ullamco ipsum magna dolor pariatur voluptate ipsum id occaecat ipsum. Dolore tempor quis duis commodo quis quis enim.</p>
+<p><a href="#top">[Top]</a></p>
+<h2 id="blockquotes"><a name="Blockquotes"></a>Blockquotes</h2>
+<p>Ad nisi laborum aute cupidatat magna deserunt eu id laboris id. Aliquip nulla cupidatat sint ex Lorem mollit laborum dolor amet est ut esse aute. Nostrud ex consequat id incididunt proident ipsum minim duis aliqua ut ex et ad quis. Laborum sint esse cillum anim nulla cillum consectetur aliqua sit. Nisi excepteur cillum labore amet excepteur commodo enim occaecat consequat ipsum proident exercitation duis id in.</p>
+<blockquote>
+<p>Ipsum et cupidatat mollit exercitation enim duis sunt irure aliqua reprehenderit mollit. Pariatur Lorem pariatur laboris do culpa do elit irure. Eiusmod amet nulla voluptate velit culpa et aliqua ad reprehenderit sit ut.</p>
+</blockquote>
+<p>Labore ea magna Lorem consequat aliquip consectetur cillum duis dolore. Et veniam dolor qui incididunt minim amet laboris sit. Dolore ad esse commodo et dolore amet est velit ut nisi ea. Excepteur ea nulla commodo dolore anim dolore adipisicing eiusmod labore id enim esse quis mollit deserunt est. Minim ea culpa voluptate nostrud commodo proident in duis aliquip minim.</p>
+<blockquote>
+<p>Qui est sit et reprehenderit aute est esse enim aliqua id aliquip ea anim. Pariatur sint reprehenderit mollit velit voluptate enim consectetur sint enim. Quis exercitation proident elit non id qui culpa dolore esse aliquip consequat.</p>
+</blockquote>
+<p>Ipsum excepteur cupidatat sunt minim ad eiusmod tempor sit.</p>
+<blockquote>
+<p>Deserunt excepteur adipisicing culpa pariatur cillum laboris ullamco nisi fugiat cillum officia. In cupidatat nulla aliquip tempor ad Lorem Lorem quis voluptate officia consectetur pariatur ex in est duis. Mollit id esse est elit exercitation voluptate nostrud nisi laborum magna dolore dolore tempor in est consectetur.</p>
+</blockquote>
+<p>Adipisicing voluptate ipsum culpa voluptate id aute laboris labore esse fugiat veniam ullamco occaecat do ut. Tempor et esse reprehenderit veniam proident ipsum irure sit ullamco et labore ea excepteur nulla labore ut. Ex aute minim quis tempor in eu id id irure ea nostrud dolor esse.</p>
+<p><a href="#top">[Top]</a></p>
+<h2 id="lists"><a name="Lists"></a>Lists</h2>
+<h3 id="ordered-list">Ordered List</h3>
+<ol>
+<li>Longan</li>
+<li>Lychee</li>
+<li>Excepteur ad cupidatat do elit laborum amet cillum reprehenderit consequat quis.
+Deserunt officia esse aliquip consectetur duis ut labore laborum commodo aliquip aliquip velit pariatur dolore.</li>
+<li>Marionberry</li>
+<li>Melon
+<ul>
+<li>Cantaloupe</li>
+<li>Honeydew</li>
+<li>Watermelon</li>
+</ul>
+</li>
+<li>Miracle fruit</li>
+<li>Mulberry</li>
+</ol>
+<h3 id="unordered-list">Unordered List</h3>
+<ul>
+<li>Olive</li>
+<li>Orange
+<ul>
+<li>Blood orange</li>
+<li>Clementine</li>
+</ul>
+</li>
+<li>Papaya</li>
+<li>Ut aute ipsum occaecat nisi culpa Lorem id occaecat cupidatat id id magna laboris ad duis. Fugiat cillum dolore veniam nostrud proident sint consectetur eiusmod irure adipisicing.</li>
+<li>Passionfruit</li>
+</ul>
+<p><a href="#top">[Top]</a></p>
+<h2 id="horizontal-rule"><a name="Horizontal"></a>Horizontal rule</h2>
+<p>In dolore velit aliquip labore mollit minim tempor veniam eu veniam ad in sint aliquip mollit mollit. Ex occaecat non deserunt elit laborum sunt tempor sint consequat culpa culpa qui sit. Irure ad commodo eu voluptate mollit cillum cupidatat veniam proident amet minim reprehenderit.</p>
+<hr/>
+<p>In laboris eiusmod reprehenderit aliquip sit proident occaecat. Non sit labore anim elit veniam Lorem minim commodo eiusmod irure do minim nisi. Dolor amet cillum excepteur consequat sint non sint.</p>
+<p><a href="#top">[Top]</a></p>
+<h2 id="table"><a name="Table"></a>Table</h2>
+<p>Duis sunt ut pariatur reprehenderit mollit mollit magna dolore in pariatur nulla commodo sit dolor ad fugiat. Laboris amet ea occaecat duis eu enim exercitation deserunt ea laborum occaecat reprehenderit. Et incididunt dolor commodo consequat mollit nisi proident non pariatur in et incididunt id. Eu ut et Lorem ea ex magna minim ipsum ipsum do.</p>
+<table><thead><tr><th style="text-align:left">Table Heading 1</th><th style="text-align:left">Table Heading 2</th><th style="text-align:center">Center align</th><th style="text-align:right">Right align</th><th style="text-align:left">Table Heading 5</th></tr></thead><tbody><tr><td style="text-align:left">Item 1</td><td style="text-align:left">Item 2</td><td style="text-align:center">Item 3</td><td style="text-align:right">Item 4</td><td style="text-align:left">Item 5</td></tr><tr><td style="text-align:left">Item 1</td><td style="text-align:left">Item 2</td><td style="text-align:center">Item 3</td><td style="text-align:right">Item 4</td><td style="text-align:left">Item 5</td></tr><tr><td style="text-align:left">Item 1</td><td style="text-align:left">Item 2</td><td style="text-align:center">Item 3</td><td style="text-align:right">Item 4</td><td style="text-align:left">Item 5</td></tr><tr><td style="text-align:left">Item 1</td><td style="text-align:left">Item 2</td><td style="text-align:center">Item 3</td><td style="text-align:right">Item 4</td><td style="text-align:left">Item 5</td></tr><tr><td style="text-align:left">Item 1</td><td style="text-align:left">Item 2</td><td style="text-align:center">Item 3</td><td style="text-align:right">Item 4</td><td style="text-align:left">Item 5</td></tr></tbody></table>
+<p>Minim id consequat adipisicing cupidatat laborum culpa veniam non consectetur et duis pariatur reprehenderit eu ex consectetur. Sunt nisi qui eiusmod ut cillum laborum Lorem officia aliquip laboris ullamco nostrud laboris non irure laboris. Cillum dolore labore Lorem deserunt mollit voluptate esse incididunt ex dolor.</p>
+<p><a href="#top">[Top]</a></p>
+<h2 id="code"><a name="Code"></a>Code</h2>
+<h3 id="inline-code">Inline code</h3>
+<p>Ad amet irure est magna id mollit Lorem in do duis enim. Excepteur velit nisi magna ea pariatur pariatur ullamco fugiat deserunt sint non sint. Duis duis est <code>code in text</code> velit velit aute culpa ex quis pariatur pariatur laborum aute pariatur duis tempor sunt ad. Irure magna voluptate dolore consectetur consectetur irure esse. Anim magna <code>&lt;strong&gt;in culpa qui officia&lt;/strong&gt;</code> dolor eiusmod esse amet aute cupidatat aliqua do id voluptate cupidatat reprehenderit amet labore deserunt.</p>
+<h3 id="highlighted">Highlighted</h3>
+<p>Et fugiat ad nisi amet magna labore do cillum fugiat occaecat cillum Lorem proident. In sint dolor ullamco ad do adipisicing amet id excepteur Lorem aliquip sit irure veniam laborum duis cillum. Aliqua occaecat minim cillum deserunt magna sunt laboris do do irure ea nostrud consequat ut voluptate ex.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8;overflow-x:auto" tabindex="0" data-language="go"><code><span class="line"><span style="color:#F97583">package</span><span style="color:#B392F0"> main</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> (</span></span>
+<span class="line"><span style="color:#9ECBFF">    &quot;</span><span style="color:#B392F0">fmt</span><span style="color:#9ECBFF">&quot;</span></span>
+<span class="line"><span style="color:#9ECBFF">    &quot;</span><span style="color:#B392F0">net/http</span><span style="color:#9ECBFF">&quot;</span></span>
+<span class="line"><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">func</span><span style="color:#B392F0"> handler</span><span style="color:#E1E4E8">(</span><span style="color:#FFAB70">w</span><span style="color:#B392F0"> http</span><span style="color:#E1E4E8">.</span><span style="color:#B392F0">ResponseWriter</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">r</span><span style="color:#F97583"> *</span><span style="color:#B392F0">http</span><span style="color:#E1E4E8">.</span><span style="color:#B392F0">Request</span><span style="color:#E1E4E8">) {</span></span>
+<span class="line"><span style="color:#E1E4E8">    fmt.</span><span style="color:#B392F0">Fprintf</span><span style="color:#E1E4E8">(w, </span><span style="color:#9ECBFF">&quot;Hi there, I love </span><span style="color:#79B8FF">%s</span><span style="color:#9ECBFF">!&quot;</span><span style="color:#E1E4E8">, r.URL.Path[</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">:])</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">func</span><span style="color:#B392F0"> main</span><span style="color:#E1E4E8">() {</span></span>
+<span class="line"><span style="color:#E1E4E8">    http.</span><span style="color:#B392F0">HandleFunc</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">&quot;/&quot;</span><span style="color:#E1E4E8">, handler)</span></span>
+<span class="line"><span style="color:#E1E4E8">    http.</span><span style="color:#B392F0">ListenAndServe</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">&quot;:8080&quot;</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">nil</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p>Ex amet id ex aliquip id do laborum excepteur exercitation elit sint commodo occaecat nostrud est. Nostrud pariatur esse veniam laborum non sint magna sit laboris minim in id. Aliqua pariatur pariatur excepteur adipisicing irure culpa consequat commodo et ex id ad.</p>
+<p><a href="#top">[Top]</a></p>
+<h2 id="inline-elements"><a name="Inline"></a>Inline elements</h2>
+<p>Sint ea anim ipsum ad commodo cupidatat do <strong>exercitation</strong> incididunt et minim ad labore sunt. Minim deserunt labore laboris velit nulla incididunt ipsum nulla. Ullamco ad laborum ea qui et anim in laboris exercitation tempor sit officia laborum reprehenderit culpa velit quis. <strong>Consequat commodo</strong> reprehenderit duis <a href="#!">irure</a> esse esse exercitation minim enim Lorem dolore duis irure. Nisi Lorem reprehenderit ea amet excepteur dolor excepteur magna labore proident voluptate ipsum. Reprehenderit ex esse deserunt aliqua ea officia mollit Lorem nulla magna enim. Et ad ipsum labore enim ipsum <strong>cupidatat consequat</strong>. Commodo non ea cupidatat magna deserunt dolore ipsum velit nulla elit veniam nulla eiusmod proident officia.</p>
+<p><img src="https://images.unsplash.com/photo-1471128466710-c26ff0d26143?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8fHx8fHx8MTY2MDc4MTk3Mw&ixlib=rb-1.2.1&q=80&utm_campaign=api-credit&utm_medium=referral&utm_source=unsplash_source&w=1080" alt="Super wide"/></p>
+<p><em>Proident sit veniam in est proident officia adipisicing</em> ea tempor cillum non cillum velit deserunt. Voluptate laborum incididunt sit consectetur Lorem irure incididunt voluptate nostrud. Commodo ut eiusmod tempor cupidatat esse enim minim ex anim consequat. Mollit sint culpa qui laboris quis consectetur ad sint esse. Amet anim anim minim ullamco et duis non irure. Sit tempor adipisicing ea laboris <code>culpa ex duis sint</code> anim aute reprehenderit id eu ea. Aute <a href="#!">excepteur proident</a> Lorem minim adipisicing nostrud mollit ad ut voluptate do nulla esse occaecat aliqua sint anim.</p>
+<p><img src="https://placekitten.com/480/400" alt="Not so big"/></p>
+<p>Incididunt in culpa cupidatat mollit cillum qui proident sit. In cillum aliquip incididunt voluptate magna amet cupidatat cillum pariatur sint aliqua est <em>enim <strong>anim</strong> voluptate</em>. Magna aliquip proident incididunt id duis pariatur eiusmod incididunt commodo culpa dolore sit. Culpa do nostrud elit ad exercitation anim pariatur non minim nisi <strong>adipisicing sunt <em>officia</em></strong>. Do deserunt magna mollit Lorem commodo ipsum do cupidatat mollit enim ut elit veniam ea voluptate.</p>
+<p>Reprehenderit non eu quis in ad elit esse qui aute id <a href="#!">incididunt</a> dolore cillum. Esse laboris consequat dolor anim exercitation tempor aliqua deserunt velit magna laboris. Culpa culpa minim duis amet mollit do quis amet commodo nulla irure.</p>
+<p><a href="#top">[Top]</a></p>
+<h2 id="mdx">MDX</h2>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8;overflow-x:auto" tabindex="0" data-language="js"><code><span class="line"><span style="color:#F97583">---</span></span>
+<span class="line"><span style="color:#B392F0">publishDate</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">&#39;Aug 02 2022&#39;</span></span>
+<span class="line"><span style="color:#B392F0">title</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">&#39;Markdown elements demo post&#39;</span></span>
+<span class="line"><span style="color:#F97583">---</span></span>
+<span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> Logo </span><span style="color:#F97583">from</span><span style="color:#9ECBFF"> &quot;@components/ui/button.astro&quot;</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">## </span><span style="color:#79B8FF">MDX</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">&lt;</span><span style="color:#79B8FF">Button</span><span style="color:#E1E4E8">&gt;Click&lt;/</span><span style="color:#79B8FF">Button</span><span style="color:#E1E4E8">&gt;</span></span></code></pre>
+<div><button class="rounded-sm text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200 px-5 py-2.5 bg-black text-white hover:bg-slate-900  border-2 border-transparent">Click Me </button></div>
+<p><a href="#top">[Top]</a></p> </div> <div class="text-center mt-8"> <a href="/blog" class="bg-gray-100 px-5 py-3 rounded-md hover:bg-gray-200 transition">← Back to Blog</a> </div>  </div>  <footer class="my-20"> <p class="text-center text-sm text-slate-500">
+Hak Cipta © 2026 Deutsche Termin. Seluruh hak cipta dilindungi.
+</p> <p class="text-center text-xs text-slate-500 mt-1">
+Dibuat oleh <a href="" target="_blank" rel="noopener" class="hover:underline">
+Zezoox
+</a> </p> </footer> <script>
+      (() => {
+        const normalizePath = (path) => {
+          if (!path) return "/";
+          const cleaned = path.replace(/\/+$/, "");
+          return cleaned === "" ? "/" : cleaned;
+        };
+
+        const syncActivePageLinks = (header) => {
+          const currentPath = normalizePath(window.location.pathname);
+          const links = Array.from(header.querySelectorAll("nav a"));
+
+          links.forEach((link) => {
+            const href = link.getAttribute("href");
+            if (
+              !href ||
+              href.startsWith("#") ||
+              href.startsWith("mailto:") ||
+              href.startsWith("tel:")
+            ) {
+              link.dataset.pageActive = "false";
+              return;
+            }
+
+            try {
+              const targetUrl = new URL(href, window.location.origin);
+              if (targetUrl.origin !== window.location.origin) {
+                link.dataset.pageActive = "false";
+                return;
+              }
+              const targetPath = normalizePath(targetUrl.pathname);
+              const isMatch =
+                targetPath === currentPath ||
+                (targetPath !== "/" && currentPath.startsWith(targetPath + "/"));
+
+              link.dataset.pageActive = isMatch ? "true" : "false";
+            } catch {
+              link.dataset.pageActive = "false";
+            }
+          });
+        };
+
+        const initFeaturesHover = () => {
+          const header = document.querySelector("header");
+          if (!header) return;
+
+          syncActivePageLinks(header);
+
+          const items = Array.from(header.querySelectorAll("nav li, nav details"));
+          const dropdowns = items.filter((el) => {
+            const text = (el.textContent || "").toLowerCase();
+            return (
+              text.includes("action") ||
+              text.includes("submenu") ||
+              text.includes("404") ||
+              el.querySelector("ul, details > div, [role='menu']")
+            );
+          });
+
+          dropdowns.forEach((item) => {
+            if (item.dataset.previewBound === "true") return;
+            item.dataset.previewBound = "true";
+
+            let closeTimer = null;
+
+            const trigger =
+              item.querySelector(":scope > summary") ||
+              item.querySelector(":scope > button") ||
+              item.querySelector(":scope > a") ||
+              item.querySelector("summary, button, a");
+
+            if (trigger) {
+              trigger.dataset.previewTrigger = "true";
+            }
+
+            const panel =
+              item.querySelector("ul") ||
+              item.querySelector("details > div") ||
+              item.querySelector("[role='menu']") ||
+              item.querySelector("div:not(:first-child)");
+
+            const setHoverOpen = (show) => {
+              if (!panel) return;
+              if (item.tagName === "DETAILS") {
+                item.open = show;
+              }
+              panel.style.display = show ? "block" : "";
+              panel.style.opacity = show ? "1" : "";
+              panel.style.visibility = show ? "visible" : "";
+              panel.style.pointerEvents = show ? "auto" : "";
+              item.dataset.hoverOpen = show ? "true" : "false";
+            };
+
+            const cancelClose = () => {
+              if (closeTimer) {
+                clearTimeout(closeTimer);
+                closeTimer = null;
+              }
+            };
+
+            const scheduleClose = () => {
+              cancelClose();
+              closeTimer = setTimeout(() => {
+                if (window.innerWidth < 768) return;
+                setHoverOpen(false);
+                if (document.activeElement && item.contains(document.activeElement)) {
+                  document.activeElement.blur();
+                }
+              }, 120);
+            };
+
+            item.addEventListener("mouseenter", () => {
+              if (window.innerWidth < 768) return;
+              cancelClose();
+              setHoverOpen(true);
+            });
+
+            item.addEventListener("mouseleave", () => {
+              if (window.innerWidth < 768) return;
+              scheduleClose();
+            });
+
+            if (panel) {
+              panel.addEventListener("mouseenter", () => {
+                if (window.innerWidth < 768) return;
+                cancelClose();
+                setHoverOpen(true);
+              });
+
+              panel.addEventListener("mouseleave", () => {
+                if (window.innerWidth < 768) return;
+                scheduleClose();
+              });
+            }
+          });
+        };
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", initFeaturesHover);
+        } else {
+          initFeaturesHover();
+        }
+        document.addEventListener("astro:after-swap", initFeaturesHover);
+      })();
+    </script>  </body> </html>
